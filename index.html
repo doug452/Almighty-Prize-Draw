@@ -8,6 +8,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
+  /* Calibre (Klim Type Foundry) — self-hosted trial files.
+     Falls back to Manrope if the files aren't present. */
+  @font-face {
+    font-family: 'Calibre';
+    src: url('calibre-test-regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Calibre';
+    src: url('calibre-test-semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Calibre';
+    src: url('calibre-test-bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
   :root {
     --navy: #1f2e8a;
     --navy-deep: #1c2a82;
@@ -24,7 +48,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   html, body {
-    font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+    font-family: 'Calibre', 'Manrope', system-ui, -apple-system, sans-serif;
     color: var(--navy);
     background: var(--peach);
     -webkit-font-smoothing: antialiased;
@@ -43,7 +67,7 @@
     justify-content: space-between;
     gap: 24px;
   }
-  .nav__logo { font-weight: 800; font-size: 22px; letter-spacing: -0.01em; }
+  .nav__logo { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
   .nav__links {
     display: flex;
     gap: 36px;
@@ -82,7 +106,7 @@
 
   .hero h1 {
     font-size: 44px;
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.05;
     letter-spacing: -0.02em;
     margin-bottom: 22px;
@@ -96,7 +120,7 @@
 
   .hero h2 {
     font-size: 26px;
-    font-weight: 800;
+    font-weight: 700;
     margin-bottom: 18px;
     letter-spacing: -0.01em;
   }
